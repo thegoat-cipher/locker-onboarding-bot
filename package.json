@@ -1,0 +1,18 @@
+{
+  "name": "locker-onboarding-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord onboarding bot: collects codename/locker details via DM and posts a formatted locker to a forum channel.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "discord.js": "^14.29.0",
+    "dotenv": "^18.0.10"
+  }
+}

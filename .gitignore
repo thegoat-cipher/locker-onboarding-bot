@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# runtime data (PII: Discord IDs, Roblox usernames)
+codenames.json
+codenames.json.*
+audit.log
+audit.log.*
+
+# runtime lock
+bot.lock
+
+# logs / OS junk
+*.log
+npm-debug.log*
+Thumbs.db
+Desktop.ini
+
+# dependencies
+node_modules/
